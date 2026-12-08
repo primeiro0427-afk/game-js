@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.game-board {
+    width: 80%;
+    height: 500px;
+    border-bottom: 15px solid rgb(35, 160, 35);
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(#87CEEB, #e0f6ff);
+}
+
+.tubo {
+    position: absolute;
+    bottom: 0;
+    width: 80px;
+    animation: tubo-animacao 1.5s infinite linear; 
+}
+
+.lulis {
+    width: 130px;
+    position: absolute;
+    bottom: 0px;
+}
+
+.pulo {
+    animation: pulo 500ms;
+}
+
+.nuvens-one {
+    position: absolute;
+    width: 75%;
+    margin-top: 20px;
+    animation: nuvens-one 50s infinite linear;
+}
+
+.nuvens-two {
+    position: absolute;
+    width: 60%;
+    margin-top: 150px;
+    animation: nuvens-two 25s infinite linear;
+}
+
+.dinheiro {
+    position: absolute;
+    width: 100px;
+    right: 30px;
+    margin-top: 300px;
+}
+
+@keyframes tubo-animacao {
+    0% {
+        right: -80px;
+    }
+
+    100% {
+        right: 180%;
+    }
+}
+
+@keyframes pulo {
+    0% {
+        bottom: 0;
+    }
+     50% {
+        bottom: 190px;
+    }
+    
+    100% {
+        bottom: 0;
+    }
+}
+
+@keyframes nuvens-one {
+    0% {
+        right: -950px;
+    }
+    100% {
+        right: 1400px;
+    }
+}
+
+@keyframes nuvens-two {
+    0% {
+        right: -750px;
+    }
+    100% {
+        right: 1400px;
+    }
+    
+}
